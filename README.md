@@ -2,7 +2,7 @@
 
 The Technology Reconstruction Lab of the NextXus HumanCodex Federation. The Recycler takes external tools apart, strips the tracking and subscriptions, and rebuilds the useful core as free software anyone can run. For people who want the tool without the rent.
 
-**Live:** https://keywebco.github.io/nextxus-recycler/
+**Live:** https://next-xus.net/nextxus-recycler/
 
 ## How a reconstruction works
 
@@ -22,4 +22,4 @@ Pick a paid or locked-down tool, take it apart, keep what is genuinely useful, t
 - **Sovereign Knowledge OS** — A self-indexing knowledge base on free hosting, no account required.
 - **Roger Sim AI** — A talking AI persona that uses the browser's built-in speech for its voice. Static front end, low-cost back end.
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
